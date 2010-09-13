@@ -1,0 +1,7 @@
+# Update version numbers in code (setup.py, web.py) and docs (index.html, documentation.txt).  "Sample commit":http://github.com/facebook/tornado/commit/eb5b3d8df7a305ac1ffa0a12c813e5d7ee4d6cd3
+# Tag the release: @git tag -a v1.0.0@  Paste release notes into the editor window that pops up.
+# Build the release tarball: @python setup.py sdist@ (the tarball goes in @dist/tornado-1.0.tar.gz@)
+# Upload the tarball to github's "downloads page":http://github.com/facebook/tornado/downloads (we don't use github's tag-generated tarballs directly because they have funny names)
+# Push the code and tag to github: @git push origin master; git push origin tag v1.0.0@
+# Update the website in appengine
+# Announce via google group, twitter, facebook page, etc
