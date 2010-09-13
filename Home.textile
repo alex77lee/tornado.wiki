@@ -1,1 +1,3 @@
-Welcome to the tornado wiki!
+Tornado is an open source version of the scalable, non-blocking web server and and tools that power FriendFeed.
+
+For more details, see "http://www.tornadoweb.org/":http://www.tornadoweb.org/
