@@ -1,7 +1,8 @@
-# Update version numbers in code (setup.py, web.py) and docs (index.html, documentation.txt).  "Sample commit":http://github.com/facebook/tornado/commit/eb5b3d8df7a305ac1ffa0a12c813e5d7ee4d6cd3
+# Update version numbers in code (@setup.py@, @__init__.py@) and docs (index.html, documentation.txt).  "Sample commit":http://github.com/facebook/tornado/commit/2338348edda61c663fff8a7f6f77cf489bf63de6
 # Tag the release: @git tag -a v1.0.0@  Paste release notes into the editor window that pops up.
 # Build the release tarball: @python setup.py sdist@ (the tarball goes in @dist/tornado-1.0.tar.gz@)
 # Upload the tarball to github's "downloads page":http://github.com/facebook/tornado/downloads (we don't use github's tag-generated tarballs directly because they have funny names)
 # Push the code and tag to github: @git push origin master; git push origin tag v1.0.0@
 # Update the website in appengine
+# Update PyPI: Go to "here":http://pypi.python.org/pypi/tornado, click edit, upload @tornado.egg-info/PKG-INFO@ (created by @setup.py sdist@).  Ask Ben for access.
 # Announce via google group, twitter, facebook page, etc
