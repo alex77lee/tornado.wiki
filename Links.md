@@ -4,3 +4,4 @@
 * [[Tornado Tracing|http://github.com/bdarnell/tornado_tracing]] - Performance tracing library for Tornado
 * [[Route decorator|http://gist.github.com/616347]] - Alternate syntax for handler configuration
 * [[trombi|http://github.com/inoi/trombi]] - An asynchronous CouchDB client running in Tornado's IOLoop
+* [[asyncmongo|http://github.com/bitly/asyncmongo]] - An asynchronous library for accessing mongodb with tornado.ioloop
