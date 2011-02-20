@@ -2,6 +2,7 @@
 # Update version numbers in code (@setup.py@, @__init__.py@) and docs (index.html, documentation.txt).  "Sample commit":http://github.com/facebook/tornado/commit/2338348edda61c663fff8a7f6f77cf489bf63de6
 # Tag the release: @git tag -a v1.1.1@  Paste release notes into the editor window that pops up.
 # Build the release tarball: @python setup.py sdist@ (the tarball goes in @dist/tornado-1.1.1.tar.gz@)
+# Test the release tarball in an isolated environment: @pip -E /tmp/test_env install dist/tornado-1.1.1.tar.gz; /tmp/test_env/bin/python -m tornado.test.runtests@
 # Upload the tarball to github's "downloads page":http://github.com/facebook/tornado/downloads (we don't use github's tag-generated tarballs directly because they have funny names)
 # For a patch relase, merge the newly-created tag into master: @git checkout master; git merge v1.1.1@
 # Push the code and tag to github: @git push origin master; git push origin tag v1.1.1@
