@@ -1,7 +1,7 @@
 * [[tornado.poweredsites.org|http://tornado.poweredsites.org]] - listing of sites using Tornado
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop
 * [[Tornado Tracing|http://github.com/bdarnell/tornado_tracing]] - Performance tracing library for Tornado
-* [[Route decorator|http://gist.github.com/616347]] - Alternate syntax for handler configuration
+* [[Tornado Add-ons|http://github.com/nod/tornado_addons]] - Small library of useful addons, including a @route decorator.
 * [[OpenCoweb|http://github.com/opencoweb/coweb]] - Framework for building cooperative web apps; includes a Tornado coweb server based on the [[cometd|http://cometd.org/]] [[Bayeux|http://cometd.org/documentation/bayeux/spec]] protocol
 * [[handlerbag|https://github.com/parente/handlerbag]] - A little layer on top of Tornado to manage a bag of dynamic utility handlers
 
