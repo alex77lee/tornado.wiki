@@ -16,3 +16,4 @@
 * [[tornadio|https://github.com/MrJoes/tornadio]] - [[Socket.IO|http://socket.io/]] server (SocketTornadIO rewrite)
 * [[momoko|https://github.com/FSX/momoko]] - Asynchronous [[Psycopg|http://initd.org/psycopg/]] wrapper.
 * [[pyhbase|https://github.com/mjrusso/pyhbase]] - includes asyncronous tornado HBase Avro client.
+* [[Pika|https://github.com/pika/pika]] - Asynchronous [[RabbitMQ|http://www.rabbitmq.com]] client.
