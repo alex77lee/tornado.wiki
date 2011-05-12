@@ -5,6 +5,7 @@
 * [[OpenCoweb|http://github.com/opencoweb/coweb]] - Framework for building cooperative web apps; includes a Tornado coweb server based on the [[cometd|http://cometd.org/]] [[Bayeux|http://cometd.org/documentation/bayeux/spec]] protocol
 * [[handlerbag|https://github.com/parente/handlerbag]] - A little layer on top of Tornado to manage a bag of dynamic utility handlers
 * [[TornadoGists|http://tornadogists.org/]] - a place to post and discuss snippets of Tornado-related code
+* [[Deft|https://github.com/rschildmeijer/deft]] - Tornado "ported" to the JVM
 
 ## Async Client Libraries built on tornado.ioloop
 
