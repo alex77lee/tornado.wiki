@@ -13,7 +13,7 @@
 * [[trombi|http://github.com/inoi/trombi]] - Asynchronous [[CouchDB|http://couchdb.apache.org/]] client
 * [[asyncmongo|http://github.com/bitly/asyncmongo]] - Asynchronous [[mongodb|http://www.mongodb.org/]] client
 * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - Asynchronous [[ampq|http://www.amqp.org/]] 0.9.1 compliant client
-* [[brukva|https://github.com/kmerenkov/brukva]] - Asynchronous [[redis|http://redis.io/]] client
+* [[brukva|https://github.com/evilkost/brukva]] - Asynchronous [[redis|http://redis.io/]] client
 * [[SocketTornadIO|https://github.com/SocketTornadIO/SocketTornad.IO]] - [[Socket.IO|http://socket.io/]] server
 * [[tornadio|https://github.com/MrJoes/tornadio]] - [[Socket.IO|http://socket.io/]] server (SocketTornadIO rewrite)
 * [[momoko|https://github.com/FSX/momoko]] - Asynchronous [[Psycopg|http://initd.org/psycopg/]] wrapper.
