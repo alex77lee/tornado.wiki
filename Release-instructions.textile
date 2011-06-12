@@ -1,3 +1,4 @@
+# Start from a clean slate: remove any @_auto2to3*@ files and the @build@ directory (consider doing @git clean -fdx@ or working from a fresh clone)
 # For a patch release, checkout the previous release (@git checkout v1.1.0@), and then make changes (using git cherry-pick or rebase as needed).  For a full release, @git checkout master@.
 # Update version numbers in code (@setup.py@, @__init__.py@) and docs (index.html, documentation.txt).  "Sample commit":http://github.com/facebook/tornado/commit/2338348edda61c663fff8a7f6f77cf489bf63de6
 # Tag the release: @git tag -a v1.1.1@  Paste release notes into the editor window that pops up.
