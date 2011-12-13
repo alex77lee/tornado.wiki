@@ -15,6 +15,11 @@
 * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - Asynchronous [[ampq|http://www.amqp.org/]] 0.9.1 compliant client
 * [[brukva|https://github.com/evilkost/brukva]] - Asynchronous [[redis|http://redis.io/]] client
 * [[tornadio2|https://github.com/MrJoes/tornadio2]] - [[Socket.IO|http://socket.io/]] server
-* [[momoko|https://github.com/FSX/momoko]] - Asynchronous [[Psycopg|http://initd.org/psycopg/]] wrapper.
-* [[pyhbase|https://github.com/mjrusso/pyhbase]] - includes asyncronous tornado HBase Avro client.
+* [[momoko|https://github.com/FSX/momoko]] - Asynchronous [[psycopg|http://initd.org/psycopg/]] wrapper.
+* [[pyhbase|https://github.com/mjrusso/pyhbase]] - Asynchronous tornado HBase Avro client.
 * [[Pika|https://github.com/pika/pika]] - Asynchronous [[RabbitMQ|http://www.rabbitmq.com]] client.
+* [[tornado-memcache|https://github.com/dpnova/tornado-memcache]] - Async [[memcached|http://memcached.org/]] client
+* [[asyncmc|https://github.com/jeffhodsdon/asyncmc]] - Asynchronous [[memcached|http://memcached.org/]] client
+* [[tornadorpc|https://github.com/joshmarshall/tornadorpc]] - Python libraries for XML/JSON RPC using the Tornado framework.
+* [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - [[adisp|https://launchpad.net/adisp]] based asynchronous MySQLdb and psycopg2 database interfaces
+* [[AsyncProcessMixIn|http://tornadogists.org/489093/]] - Asynchronous client for [[subprocess|http://docs.python.org/library/subprocess.html]]
