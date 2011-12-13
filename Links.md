@@ -18,11 +18,12 @@
 * [[momoko|https://github.com/FSX/momoko]] - Asynchronous [[psycopg|http://initd.org/psycopg/]] wrapper.
 * [[pyhbase|https://github.com/mjrusso/pyhbase]] - Asynchronous tornado HBase Avro client.
 * [[Pika|https://github.com/pika/pika]] - Asynchronous [[RabbitMQ|http://www.rabbitmq.com]] client.
-* [[tornado-memcache|https://github.com/dpnova/tornado-memcache]] - Async [[memcached|http://memcached.org/]] client
+* [[tornado-memcache|https://github.com/dpnova/tornado-memcache]] - Asynchronous [[memcached|http://memcached.org/]] client
 * [[asyncmc|https://github.com/jeffhodsdon/asyncmc]] - Asynchronous [[memcached|http://memcached.org/]] client
 * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]] - Python libraries for XML/JSON RPC using the Tornado framework.
 * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - [[adisp|https://launchpad.net/adisp]] based asynchronous MySQLdb and psycopg2 database interfaces
 * [[AsyncProcessMixIn|http://tornadogists.org/489093/]] - Asynchronous client for [[subprocess|http://docs.python.org/library/subprocess.html]]
+* [[smtp|https://gist.github.com/1358253]] - Asynchronous SMTP client
 
 ## Interesting Tornado-based projects
 
