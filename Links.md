@@ -23,3 +23,8 @@
 * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]] - Python libraries for XML/JSON RPC using the Tornado framework.
 * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - [[adisp|https://launchpad.net/adisp]] based asynchronous MySQLdb and psycopg2 database interfaces
 * [[AsyncProcessMixIn|http://tornadogists.org/489093/]] - Asynchronous client for [[subprocess|http://docs.python.org/library/subprocess.html]]
+
+## Interesting Tornado-based projects
+
+* [[protocolbuf-rpc-server|http://code.google.com/p/protocolbuf-rpc-server/source/browse/#svn%2Ftrunk%2Fprotocolbuf-rpc-serverhttps]] - RPC server using protobuf
+* [[whirlwind|https://github.com/trendrr/whirlwind]] - Tornado-based web framework (mako, mongodb)
