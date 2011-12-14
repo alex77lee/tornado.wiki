@@ -55,7 +55,6 @@ and MongoDB.
 * [[pycket|https://github.com/diogobaeder/pycket]] - session library, written for use with Redis or Memcached, and Tornado
 * [[shrapnel|https://github.com/kurtiss/shrapnel]] -  a set of tools for building webapps on top of Tornado
 * [[Swirl|http://code.naeseth.com/swirl/]] - async decorator (made redundant in Tornado 2.1+ by tornado.gen?)
-* [[whirlwind|https://github.com/trendrr/whirlwind]] - Tornado-based web framework (mako, mongodb)
 * [[Tornado Add-ons|http://github.com/nod/tornado_addons]] - Small library of useful addons, including a @route decorator.
 * [[tornado-util|https://github.com/hhru/tornado-util]] - helpers functions that emerged from production
 use of Tornado in hh.ru
@@ -64,6 +63,7 @@ use of Tornado in hh.ru
 * [[Tornado Tracing|http://github.com/bdarnell/tornado_tracing]] - Performance tracing library for Tornado
 * [[Tornado Tools|http://truemped.github.com/tornadotools/]] - This is a small library integrating other libraries as well as providing smaller tools for working with Tornado
 * [[Torneira|https://github.com/marcelnicolay/torneira]] - Torneira is a lightweight and rapid web framework build on top of Tornado
+* [[whirlwind|https://github.com/trendrr/whirlwind]] - Tornado-based web framework (mako, mongodb)
 
 ## Projects Built on Tornado
 * [[angemon|https://github.com/fanzeyi/angemon]] - blog system (more involved than the demo)
