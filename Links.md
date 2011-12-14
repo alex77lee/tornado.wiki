@@ -1,4 +1,4 @@
-## General
+## General Resources
 * [[tornado.poweredsites.org|http://tornado.poweredsites.org]] - listing of sites using Tornado
 * [[TornadoGists|http://tornadogists.org/]] - a place to post and discuss snippets of Tornado-related code
 * [[tornadoweb.cn|http://www.tornadoweb.cn]] - A mirror site of tornadoweb.org for China Tornado Users
