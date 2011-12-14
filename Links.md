@@ -37,6 +37,7 @@
   * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]]
 
 ## Web API Libraries
+* [[asyncboto|https://github.com/almost/asyncboto]] - PoC/alpha async version of [[boto|http://code.google.com/p/boto/]] (for [[AWS|http://aws.amazon.com/]])
 * [[async-python-twitter|https://github.com/kzk/async-python-twitter]] - Asynchronous version of (an outdated 0.6-devel version) of [[python-twitter|http://code.google.com/p/python-twitter/]]
 * [[greplin-tornado-kissmetrics|https://github.com/Greplin/greplin-tornado-kissmetrics]] - A client for the Kissmetrics API
 * [[greplin-tornado-mixpanel|https://github.com/Greplin/greplin-tornado-mixpanel]] - A client for the Mixpanel API
