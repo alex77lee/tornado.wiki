@@ -83,6 +83,7 @@ use of Tornado in hh.ru
 * [[tweetwatcher|https://github.com/joshmarshall/tweetwatcher]] - Tiny Tornado site for monitoring Twitter Streaming API with Websockets / long polling
 * [[TwitTornado|https://github.com/godavemon/TwitTornado]] - a real-time Twitter Client
 * [[uploadr|https://github.com/nbarrientos/uploadr]] - Simple file hosting service written on top of Tornado
+* [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB)
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop
