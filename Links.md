@@ -1,7 +1,7 @@
 ## General Resources
-* [[tornado.poweredsites.org|http://tornado.poweredsites.org]] - listing of sites using Tornado
-* [[TornadoGists|http://tornadogists.org/]] - a place to post and discuss snippets of Tornado-related code
-* [[tornadoweb.cn|http://www.tornadoweb.cn]] - A mirror site of tornadoweb.org for China Tornado Users
+* [[tornado.poweredsites.org|http://tornado.poweredsites.org]] - Listing of sites using Tornado.
+* [[TornadoGists|http://tornadogists.org/]] - A place to post and discuss snippets of Tornado-related code.
+* [[tornadoweb.cn|http://www.tornadoweb.cn]] - A mirror site of tornadoweb.org for China Tornado Users.
 
 ## Async Client Libraries built on tornado.ioloop
 * [[AMPQ|http://www.amqp.org/]]
@@ -37,15 +37,16 @@
   * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]]
 
 ## Web API Libraries
-* [[async_dropbox|https://github.com/bdarnell/async_dropbox]] - asynchronous python interface to the Dropbox API
-* [[asyncboto|https://github.com/almost/asyncboto]] - PoC/alpha async version of [[boto|http://code.google.com/p/boto/]] (for [[AWS|http://aws.amazon.com/]])
-* [[async-python-twitter|https://github.com/kzk/async-python-twitter]] - Asynchronous version of (an outdated 0.6-devel version) of [[python-twitter|http://code.google.com/p/python-twitter/]]
-* [[greplin-tornado-kissmetrics|https://github.com/Greplin/greplin-tornado-kissmetrics]] - A client for the Kissmetrics API
-* [[greplin-tornado-mixpanel|https://github.com/Greplin/greplin-tornado-mixpanel]] - A client for the Mixpanel API
-* [[greplin-tornado-ses|https://github.com/Greplin/greplin-tornado-ses]] - An asynchronous client for Amazon SES
-* [[greplin-tornado-sendgrid|https://github.com/Greplin/greplin-tornado-sendgrid]] - A client for the Sendgrid API
-* [[greplin-tornado-stripe|https://github.com/Greplin/greplin-tornado-stripe]] - Tornado bindings for Stripe's API
-* [[TweetStream|https://github.com/joshmarshall/TweetStream]] - Simple Twitter Streaming client for Tornado
+* [[async_dropbox|https://github.com/bdarnell/async_dropbox]] - Asynchronous python interface to the Dropbox API.
+* [[asyncboto|https://github.com/almost/asyncboto]] - PoC/alpha async version of [[boto|http://code.google.com/p/boto/]] (for [[AWS|http://aws.amazon.com/]]).
+* [[async-python-twitter|https://github.com/kzk/async-python-twitter]] - Asynchronous version of (an outdated 0.6-devel version) of [[python-twitter|http://code.google.com/p/python-twitter/]].
+* [[greplin-tornado-kissmetrics|https://github.com/Greplin/greplin-tornado-kissmetrics]] - A client for the Kissmetrics API.
+* [[greplin-tornado-mixpanel|https://github.com/Greplin/greplin-tornado-mixpanel]] - A client for the Mixpanel API.
+* [[greplin-tornado-ses|https://github.com/Greplin/greplin-tornado-ses]] - An asynchronous client for Amazon SES.
+* [[greplin-tornado-sendgrid|https://github.com/Greplin/greplin-tornado-sendgrid]] - A client for the Sendgrid API.
+* [[greplin-tornado-stripe|https://github.com/Greplin/greplin-tornado-stripe]] - Tornado bindings for Stripe's API.
+* [[sso|https://github.com/liftoff/GateOne/blob/master/gateone/sso.py]] - Tornado authentication handler to perform Single Sign-On (SSO) via Kerberos.
+* [[TweetStream|https://github.com/joshmarshall/TweetStream]] - Simple Twitter Streaming client for Tornado.
 
 ## Helper Libraries / Frameworks
 * [[AsyncMongo-Sessions|https://github.com/joerussbowman/AsyncMongo-Sessions]] - A sessions library for Tornado using AsyncMongo
@@ -67,24 +68,25 @@ use of Tornado in hh.ru
 * [[whirlwind|https://github.com/trendrr/whirlwind]] - Tornado-based web framework (mako, mongodb)
 
 ## Projects Built on Tornado
-* [[angemon|https://github.com/fanzeyi/angemon]] - blog system (more involved than the demo)
-* [[dillinger|https://github.com/ExtensionFM/dillinger] - Tornado + ZMQ proof of concept
-* [[hbase-tornado-demo|https://github.com/hammer/hbase-tornado-demo]] - A demonstration of how to use HBase and Tornado to build a web application
+* [[angemon|https://github.com/fanzeyi/angemon]] - Blog system (more involved than the demo).
+* [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
+* [[Gate One|https://github.com/liftoff/GateOne]] - Web-based Terminal Emulator and SSH Client.
+* [[hbase-tornado-demo|https://github.com/hammer/hbase-tornado-demo]] - A demonstration of how to use HBase and Tornado to build a web application.
 * [[protocolbuf-rpc-server|http://code.google.com/p/protocolbuf-rpc-server/source/browse/#svn%2Ftrunk%2Fprotocolbuf-rpc-serverhttps]] - RPC server using protobuf
 * [[ragechats|https://github.com/ragechats/ragechats]] - Reddit themed real-time chats using Tornado, WebSockets, and Redis.
-* [[redqueue|https://github.com/superisaac/redqueue]] - A light-weight queue server in python tornado, it uses memcache protocol and store queues persistently
-* [[Scale0|https://github.com/joerussbowman/Scale0]] - A proxy server using zeromq and Tornado
-* [[spotnado|https://github.com/mkjones/spotnado]] - A Tornado webserver for controlling Spotify
+* [[redqueue|https://github.com/superisaac/redqueue]] - A light-weight queue server in python tornado, it uses memcache protocol and store queues persistently.
+* [[Scale0|https://github.com/joerussbowman/Scale0]] - A proxy server using zeromq and Tornado.
+* [[spotnado|https://github.com/mkjones/spotnado]] - A Tornado webserver for controlling Spotify.
 * [[Spyder|http://retresco.github.com/Spyder/]] - Spyder is a scalable web-spider written in Python using the non-blocking Tornado library and ZeroMQ as messaging layer. The messages are serialized using Thrift.
-* [[tornado-blog|https://github.com/bgolub/tornado-blog]] - blog system (more involved than the demo)
-* [[tornadio-chat|https://github.com/gabrielfalcao/tornadio-chat]] - socket.io + tornado chat example
+* [[tornado-blog|https://github.com/bgolub/tornado-blog]] - Blog system (more involved than the demo).
+* [[tornadio-chat|https://github.com/gabrielfalcao/tornadio-chat]] - socket.io + tornado chat example.
 * [[tornado-couchdb-pubsubhubbub-aggregator|https://github.com/bsstoner/tornado-couchdb-pubsubhubbub-aggregator]] - Simple Tornado app that accepts posts from PubSubHubBub feeds, saves the entries to couchdb and streams them live to the page as they come in.
-* [[torque|https://github.com/thruflo/torque]] - A web hook task queue based on tornado and redis
-* [[tweetwatcher|https://github.com/joshmarshall/tweetwatcher]] - Tiny Tornado site for monitoring Twitter Streaming API with Websockets / long polling
-* [[TwitTornado|https://github.com/godavemon/TwitTornado]] - a real-time Twitter Client
-* [[uploadr|https://github.com/nbarrientos/uploadr]] - Simple file hosting service written on top of Tornado
-* [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB)
+* [[torque|https://github.com/thruflo/torque]] - A web hook task queue based on tornado and redis.
+* [[tweetwatcher|https://github.com/joshmarshall/tweetwatcher]] - Tiny Tornado site for monitoring Twitter Streaming API with Websockets / long polling.
+* [[TwitTornado|https://github.com/godavemon/TwitTornado]] - a real-time Twitter Client.
+* [[uploadr|https://github.com/nbarrientos/uploadr]] - Simple file hosting service written on top of Tornado.
+* [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB).
 
 ## Tornado Ports
-* [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop
-* [[gtornado|https://github.com/wil/gtornado]] - Monkey-patched module to use gevent
+* [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
+* [[gtornado|https://github.com/wil/gtornado]] - Monkey-patched module to use gevent.
