@@ -57,6 +57,7 @@ and MongoDB.
 * [[pycket|https://github.com/diogobaeder/pycket]] - session library, written for use with Redis or Memcached, and Tornado
 * [[shrapnel|https://github.com/kurtiss/shrapnel]] -  a set of tools for building webapps on top of Tornado
 * [[Swirl|http://code.naeseth.com/swirl/]] - async decorator (made redundant in Tornado 2.1+ by tornado.gen?)
+* [[Tinman|http://github.com/gmr/tinman]] - support package including an application wrapper/runner and a set of handy decorators
 * [[Tornado Add-ons|http://github.com/nod/tornado_addons]] - Small library of useful addons, including a @route decorator.
 * [[tornado-util|https://github.com/hhru/tornado-util]] - helpers functions that emerged from production
 use of Tornado in hh.ru
