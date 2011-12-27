@@ -4,8 +4,8 @@
 * [[tornadoweb.cn|http://www.tornadoweb.cn]] - A mirror site of tornadoweb.org for China Tornado Users.
 
 ## Async Client Libraries built on tornado.ioloop
-* [[AMPQ|http://www.amqp.org/]]
-  * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - [[ampq|http://www.amqp.org/]] 0.9.1 compliant
+* [[AMQP|http://www.amqp.org/]]
+  * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - [[amqp|http://www.amqp.org/]] 0.9.1 compliant
 * [[CouchDB|http://couchdb.apache.org/]]
   * [[trombi|http://github.com/inoi/trombi]]
 * DNS
