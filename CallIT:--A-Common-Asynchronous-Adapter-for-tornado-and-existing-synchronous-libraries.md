@@ -5,7 +5,7 @@ However, the lack of asynchronous libraries and the model of reinventing the whe
 And I named it to CallIT which stands for “Call In Thread”. 
 
 After some refactorring and optimizing, the new version is listed below:
-Samples:
+
 
 
 	#!/usr/bin/env python
@@ -14,7 +14,7 @@ Samples:
 	'''
 	Created on Mar 25, 2012
 	
-	@author: kvhua
+	@author: huahl
 	'''
 	
 	import tornado.ioloop;
@@ -107,7 +107,7 @@ callit.py
 	Created on Mar 27, 2012
 	     
 	@author: Hua Hongliang
-	@mail:   huahl@126.com
+	@email:   huahl@126.com
 	
 	licensed under BSD license
 	
