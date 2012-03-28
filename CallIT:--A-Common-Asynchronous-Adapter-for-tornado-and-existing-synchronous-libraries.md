@@ -4,7 +4,9 @@ However, the lack of asynchronous libraries and the model of reinventing the whe
 
 And I named it to CallIT which stands for “Call In Thread”. 
 
+After some refactorring and optimizing, the new version is listed below:
 Samples:
+
 
 	#!/usr/bin/env python
 	# -*- coding: utf-8 -*-
@@ -12,8 +14,7 @@ Samples:
 	'''
 	Created on Mar 25, 2012
 	
-	@author: Hua Hongliang 
-	@email:  huahl@126.com
+	@author: kvhua
 	'''
 	
 	import tornado.ioloop;
@@ -41,7 +42,7 @@ Samples:
 	        res.append(i);
 	            
 	    #simulate long duration operation
-	    time.sleep(5.0);
+	    time.sleep(1.0);
 	    
 	    return res;
 	
@@ -51,12 +52,12 @@ Samples:
 	    @tornado.gen.engine
 	    def get(self):
 	        # exec function in thread pool
-	        sum, error = yield tornado.gen.Task(CallIT().gen_exc, add, 1, 3);
-	
+	        sum, error = yield tornado.gen.Task(CallIT.gen_run, add, 1, 3);
+	        
 	        # exec pymongo in thread pool
-	        conn, error = yield tornado.gen.Task(CallIT().gen_exc, connect_mongo);
+	        conn, error = yield tornado.gen.Task(CallIT.gen_run, connect_mongo);
 	        if not error:
-	            json, error = yield tornado.gen.Task(CallIT().gen_exc, search_mongo, conn.test.d);
+	            json, error = yield tornado.gen.Task(CallIT.gen_run, search_mongo, conn.test.d);
 	            
 	        if error:
 	            self.write("org_exc: " + str(error.org_exc()));
@@ -72,11 +73,16 @@ Samples:
 	        if conn:
 	            conn.end_request();
 	        
+	        print("finished");
+	        
+	        
 	class EchoWebSocket(tornado.websocket.WebSocketHandler):
 	    def open(self): 
 	        print("WebSocket opened");
+	        
 	    def on_message(self, message):
 	        self.write_message(u"You said: " + message);
+	    
 	    def on_close(self):
 	        print("WebSocket closed");
 	        
@@ -92,8 +98,9 @@ Samples:
 	    application.listen(8888);    
 	    tornado.ioloop.IOLoop.instance().start();
 	    
-	
-And the source list for callit module is as below:
+	    
+---------------------------------------------------------------------------------
+callit.py	
 	
 	'''
 	Call In Thread using thread pool
@@ -102,15 +109,15 @@ And the source list for callit module is as below:
 	@author: Hua Hongliang
 	@mail:   huahl@126.com
 	
-	BSD license
-	...
-	...
+	licensed under BSD license
 	
 	'''
 	
 	import Queue;
 	import time;
 	import threading;
+	import logging;
+	import traceback
 	
 	class CallITException(Exception):
 	    '''
@@ -118,11 +125,11 @@ And the source list for callit module is as below:
 	    or stopped. RUN_ERROR exception is raised when executing the called if failed
 	    '''
 	    NOT_STARTED = 1;
-	    TOO_BUSY    = 2;
-	    STOPPED     = 3;
-	    RUN_ERROR   = 4;
+	    TOO_BUSY = 2;
+	    STOPPED = 3;
+	    RUN_ERROR = 4;
 	    
-	    def __init__(self, errcode, org_exc = None, org_traceback = None):
+	    def __init__(self, errcode, org_exc=None, org_traceback=None):
 	        '''
 	        NOT_STARTED, TOO_BUSY or STOPPED
 	        '''
@@ -130,9 +137,14 @@ And the source list for callit module is as below:
 	        
 	        self.__org_exc = org_exc;
 	        self.__org_traceback = org_traceback;
-	        
+	                
+	    def __str__(self):
+	        return "CallITException(" + ["UNKNOWN", "NOT_STARTED", "TOO_BUSY", "STOPPED", "RUN_ERROR"][self.__error_code] + ")";
+	    
+	    def __repr__(self):
+	        return str(self);
+	    
 	    def error_code(self):
-	        
 	        return self.__error_code;
 	    
 	    def org_exc(self):
@@ -146,11 +158,11 @@ And the source list for callit module is as below:
 	    Call functions or method using thread pool.
 	    '''
 	    
-	    # thread pool
-	    __pool_pending_calls = None;
-	    __pool_size = 0;
-	    __pool_thread_ids = None;
 	    __quit = False;
+	    __pool_size = 0;
+	    __pool_pending_calls = None;
+	    __pool_thread_ids = None;
+	    __pool_idle_callit_objs = None;
 	    
 	    @classmethod
 	    def has_pendings(cls):
@@ -164,8 +176,7 @@ And the source list for callit module is as below:
 	        '''
 	        start thread pool and prepare to handle calling requests.
 	        poolsize specifies how many threads should be used to run calling requests 
-	        and should be greater or equal 1. Note that the poolsize is also specifies
-	        the size of backlog for requests.  
+	        and should be greater than or equal to 1. 
 	        '''
 	        if cls.__pool_pending_calls != None:
 	            # started already
@@ -177,13 +188,15 @@ And the source list for callit module is as below:
 	        cls.__pool_pending_calls = Queue.Queue(cls.__pool_size);
 	        cls.__pool_thread_ids = Queue.Queue(cls.__pool_size);
 	        
-	        ndx = 0;
-	        while ndx < cls.__pool_size:
-	            #thread.start_new_thread(cls.__worker_thread, (ndx,));
-	            t = threading.Thread(None, cls.__worker_thread, "CallIT-" + str(ndx), (ndx, ));
+	        for ndx in xrange(0, cls.__pool_size):
+	            t = threading.Thread(None, cls.__worker_thread, "CallIT-" + str(ndx), (ndx,));
 	            t.start();
-	            ndx += 1;
 	               
+	        cls.__pool_idle_callit_objs = Queue.Queue(cls.__pool_size);
+	        for ndx in xrange(0, cls.__pool_size):
+	            cls.__pool_idle_callit_objs.put(CallIT());
+	        
+	        
 	    @classmethod
 	    def stop_pool(cls):
 	        if not cls.__pool_pending_calls:
@@ -191,19 +204,23 @@ And the source list for callit module is as below:
 	        
 	        cls.__quit = True;
 	        
-	        ndx = 0;
-	        while ndx < cls.__pool_size:
-	            CallIT().exc(None, cls.__dummy_stopping_call);
-	            ndx += 1;
-	        
+	        for ndx in xrange(0, cls.__pool_size):
+	            try: CallIT.run(None, cls.__dummy_stopping_call);
+	            except CallITException: pass
+	                
 	        while not cls.__pool_thread_ids.empty():
 	            time.sleep(0.05);
 	            
 	        while not cls.__pool_pending_calls.empty():    
-	            cls.__pool_pending_calls.get(block = False);
+	            cls.__pool_pending_calls.get(block=False);
+	        while not cls.__pool_idle_callit_objs.empty():    
+	            cls.__pool_idle_callit_objs.get(block=False);
 	            
+	        cls.__pool_size = 0;
 	        cls.__pool_thread_ids = None;
 	        cls.__pool_pending_calls = None;
+	        cls.__pool_idle_callit_objs = None;
+	        
 	
 	    def __init__(self):
 	        self.callee_callback = None;
@@ -225,55 +242,93 @@ And the source list for callit module is as below:
 	        self.response = None;
 	        self.error = None;
 	        
-	    def gen_exc(self, callee, *args, **kwargs):
+	    @classmethod
+	    def gen_run(cls, callee, *args, **kwargs):
 	        '''
-	        Should be only used with tornado.gen
+	        Should be used only with tornado.gen
 	        
 	        Using tornado.gen.Task to yield a async call to fucntion callee with args and kwargs.
-	        The Task will return a tuple of (response, error), where error is a
-	        CallITException instance if failed.
+	        The Task will return a tuple of (response, error) when finished, where error is a
+	        CallITException instance if callee running failed.
 	        
+	        CallITException is raised immediately if failed to start.  
+	        
+	        The class method start_pool(poolsize) should be called before calling this method.
+	
 	        sample:
-	            response, error = yield tornado.gen.Task(CallIT().gen_exc, someFunc, arg1, arg2, ... );        
+	            response, error = yield tornado.gen.Task(CallIT.gen_run, someFunc, arg1, arg2, ... );        
 	            if error:
-	                print("org_exc: " + str(error.org_exc()));
-	                print("org_traceback: " + error.org_traceback());
+	                logging.debug("org_exc: " + str(error.org_exc()));
+	                logging.debug("org_traceback: " + error.org_traceback());
 	            else:
 	                handle(response);
 	
 	        '''        
+	                
+	        if CallIT.__quit and callee != CallIT.__dummy_stopping_call:
+	            raise CallITException(CallITException.STOPPED);
+	        if not CallIT.__pool_pending_calls:
+	            raise CallITException(CallITException.NOT_STARTED);
+	 
+	        try:
+	            idle = cls.__pool_idle_callit_objs.get(block=False);
+	        except Queue.Empty:
+	            raise CallITException(CallITException.TOO_BUSY);
+	
+	        idle.__cleanup();
 	        
-	        self.gen_callback = kwargs["callback"];
+	        idle.gen_callback = kwargs["callback"];
 	        del kwargs["callback"];
+	
+	        idle.callee_callback = idle.__gen_run_callback;
+	        idle.callee = callee;
+	        idle.args = args;
+	        idle.kwargs = kwargs;
 	        
-	        self.exc(self.__gen_exc_callback, callee, *args, **kwargs);
+	        # add to pool, try is not need
+	        CallIT.__pool_pending_calls.put(idle);
 	        
-	    def exc(self, callee_callback, callee, *args, **kwargs):
-	        '''
-	        Can be used directly without tornado.gen
+	
+	    @classmethod
+	    def run(cls, callee_callback, callee, *args, **kwargs):
+	        '''        
+	        Call a callee function with args and kwargs in thread pool and 
+	        the callee_callback(if not None) with response, error will be 
+	        called when finished. 
 	        
-	        Call a callee function with arguments in thread pool and call the callee_callback(if not None) with the CallIT object, 
-	        response and error when finished. CallITException is raised immediately if none idle thread was found.  
+	        CallITException is raised immediately if failed to start.  
 	        
-	        The class method start_pool(poolsize) should be called before any CallIT object is constructed.
+	        The callee_callback should be a function or method like:
+	            def callit_handler(response, error):
+	                pass
+	            class foo(object):
+	                def callit_handler(self, response, error):
+	                    pass
+	        
+	        The class method start_pool(poolsize) should be called before this,
+	        and it can be used directly without tornado.gen
+	
 	        '''
 	        if CallIT.__quit and callee != CallIT.__dummy_stopping_call:
 	            raise CallITException(CallITException.STOPPED);
 	        if not CallIT.__pool_pending_calls:
 	            raise CallITException(CallITException.NOT_STARTED);
-	            
-	        self.callee_callback = callee_callback;
-	        self.callee = callee;
-	        self.args = args;
-	        self.kwargs = kwargs;
-	        
-	        # add to pool
+	 
 	        try:
-	            CallIT.__pool_pending_calls.put(self);
-	        except Queue.Full:
+	            idle = cls.__pool_idle_callit_objs.get(block=False);
+	        except Queue.Empty:
 	            raise CallITException(CallITException.TOO_BUSY);
 	        
-	    def __exc(self):
+	        idle.__cleanup();
+	        idle.callee_callback = callee_callback;
+	        idle.callee = callee;
+	        idle.args = args;
+	        idle.kwargs = kwargs;
+	        
+	        # add to pool, try is not need
+	        CallIT.__pool_pending_calls.put(idle);
+	        
+	    def __run(self):
 	        '''
 	        Pick up an idle thread and run self.callee in the thread, 
 	        if failed to found a idle thread, TooBusyException is raised.
@@ -281,36 +336,39 @@ And the source list for callit module is as below:
 	        res = None;
 	        err = None;
 	        try:
-	            res = self.callee(*self.args, **self.kwargs);
+	            res = self.callee(*self.args, **self.kwargs);            
 	        except Exception as inst:
-	            import traceback
 	            tb = traceback.format_exc();
-	            print(tb);
+	            logging.error(" >>>\n%s\nCallIT run error:\n%s%s\n", '-' * 80, tb, '-' * 80);
 	            err = CallITException(CallITException.RUN_ERROR, inst, tb);
 	        
 	        if self.callee_callback:
-	            self.callee_callback(res, err);
+	            try:
+	                self.callee_callback(res, err);
+	            except Exception as inst:
+	                tb = traceback.format_exc();
+	                logging.error(" >>>\n%s\nCallIT uncautch error in callback:\n%s%s\n", '-' * 80, tb, '-' * 80);
 	        
-	    def __gen_exc_callback(self, response, error):
+	    def __gen_run_callback(self, response, error):
 	        from tornado.ioloop import IOLoop;
 	        
 	        if error:
-	            print "gen_callback error: ", error;
 	            self.error = error;
 	        else:    
-	            print "gen_callback response: ", response;
 	            self.response = response;
 	          
 	        # should return to IOLoop thread  
 	        IOLoop.instance().add_callback(self.__io_callback);
 	        
-	    def __io_callback(self):            
+	    def __io_callback(self):        
+	        # restore kwargs for tornado.gen
+	        self.kwargs["callback"] = self.gen_callback;
 	        self.gen_callback((self.response, self.error));
 	        self.__cleanup();
 	        
 	        
 	    @classmethod
-	    def __dummy_stopping_call():
+	    def __dummy_stopping_call(cls):
 	        '''
 	        dummy task used to stop thread pooling immediately. 
 	        '''
@@ -318,25 +376,31 @@ And the source list for callit module is as below:
 	                
 	    @classmethod
 	    def __worker_thread(cls, id):
-	        print("CallIT worker[%d] started" % id);
+	        logging.info("CallIT worker[%d] started" % id);
 	        cls.__pool_thread_ids.put(id);
 	        while not cls.__quit:
-	            callit = cls.__pool_pending_calls.get(block = True);
-	            callit.__exc();
+	            callit = cls.__pool_pending_calls.get(block=True);
+	            callit.__run();
+	            
+	            cls.__pool_idle_callit_objs.put(callit);
 	                
 	        
-	        print("CallIT worker[%d] stopped" % id);
-	        cls.__pool_thread_ids.get(block = True);
+	        logging.info("CallIT worker[%d] stopped" % id);
+	        cls.__pool_thread_ids.get(block=True);
 	        
 	        
 	### test        
 	if __name__ == "__main__":
+	    logging.basicConfig(**{"level": logging.NOTSET});
+	    
+	    # init CallIT thread pool
+	    CallIT.start_pool(5);
 	            
-	    def add(a, b = 0):
+	    def add(a, b=0):
 	        return a + b;
 	    
 	    class TestObject(object):
-	        def __init__(self, base = 0):
+	        def __init__(self, base=0):
 	            self._base = base;
 	            
 	        def add(self, addent):
@@ -347,34 +411,39 @@ And the source list for callit module is as below:
 	            return kwargs["email"];
 	        
 	        def test_except(self):
-	            raise Exception("TestException");
-	            
+	            raise Exception("OK for test! Test Exception.");
+	               
+	        def on_add_result(self, response, error):
+	            logging.debug("TestObject on_add_result response " + str(response));
+	            #test callback uncautch exception
+	            raise Exception("OK for test! And you shouldn't raise error in callback.")
 	            
 	    def callit_handler(response, error):
 	        if error:
-	            print("callit_handler error:\n" + str(error) + "\n");
+	            logging.debug("\tcallit_handler got an error: " + str(error) + "\n");
 	            return;
 	        
-	        print("callit_handler finished with no error, response: " + str(response) + "\n");
+	        logging.debug("\tcallit_handler finished with no error, response: " + str(response) + "\n");
 	        
-	    # init CallIT thread pool
-	    CallIT.start_pool(5);
+	
+	
 	    
-	    print("CallIT().exc(add, 1, 3).exc(): ");
-	    try: CallIT().exc(callit_handler, add, 1, b = 3);
-	    except CallITException as e: print("CallITException %d" % e.error_code())
+	    logging.debug("CallIT.run(add, 1, 3): ");
+	    try: CallIT.run(callit_handler, add, 1, b=3);
+	    except CallITException as e: logging.debug("Failed to start due to %s" % repr(e))
 	    
-	    print("CallIT().exc(TestObject(5).add, 1): ");
-	    try: CallIT().exc(callit_handler, TestObject(5).add, 1);
-	    except CallITException as e: print("CallITException %d" % e.error_code())
+	    logging.debug("CallIT().run(TestObject(5).add, 1): ");
+	    testObj = TestObject(5);
+	    try: CallIT.run(testObj.on_add_result, testObj.add, 1);
+	    except CallITException as e: logging.debug("Failed to start due to %s" % repr(e))
 	    
-	    print("CallIT().exc(TestObject().test_kwargs): ");
-	    try: CallIT().exc(callit_handler, TestObject().test_kwargs, **{"email": "huahl@126.com", "name": "huahl"});
-	    except CallITException as e: print("CallITException %d" % e.error_code())
+	    logging.debug("CallIT.run(TestObject().test_kwargs): ");
+	    try: CallIT().run(callit_handler, TestObject().test_kwargs, **{"email": "huahl@126.com", "name": "huahl"});
+	    except CallITException as e: logging.debug("Failed to start due to %s" % repr(e))
 	    
-	    print("CallIT().exc(TestObject().test_except): ");
-	    try: CallIT().exc(callit_handler, TestObject().test_except);
-	    except CallITException as e: print("CallITException %d" % e.error_code())
+	    logging.debug("CallIT.run(TestObject().test_except): ");
+	    try: CallIT().run(callit_handler, TestObject().test_except);
+	    except CallITException as e: logging.debug("Failed to start due to %s" % repr(e))
 	
 	    while CallIT.has_pendings():
 	          time.sleep(0.05);
@@ -384,4 +453,4 @@ And the source list for callit module is as below:
 	    while CallIT.has_pendings():
 	          time.sleep(0.05);
 	    
-	    print("Application quit!")
+	    logging.debug("Application quit!")
