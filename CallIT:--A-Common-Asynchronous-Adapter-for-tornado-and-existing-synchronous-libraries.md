@@ -109,7 +109,7 @@ callit.py
 	@author: Hua Hongliang
 	@email:   huahl@126.com
 	
-	licensed under BSD license
+	licensed under APACHE license.
 	
 	'''
 	
