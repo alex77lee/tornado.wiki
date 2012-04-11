@@ -1,4 +1,4 @@
-I found tornado through WEB on last Sunday. After googled a lot of guilds and performance benchmarks, I appreciate it very much and love tornado.gen module especially. 
+I found tornado through WEB on last Sunday. After googled a lot of guilds and performance benchmarks, I appreciate it very much and like tornado.gen module especially. 
 
 However, the lack of asynchronous libraries and the model of reinventing the wheel for its synchronous ones was very disappointing for me. So, I wrote the following util to use existing synchronous libraries or module without blocking tornado.
 
