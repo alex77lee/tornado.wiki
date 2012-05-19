@@ -68,7 +68,7 @@ use of Tornado in hh.ru
 * [[Tornado Tracing|http://github.com/bdarnell/tornado_tracing]] - Performance tracing library for Tornado
 * [[Tornado Tools|http://truemped.github.com/tornadotools/]] - This is a small library integrating other libraries as well as providing smaller tools for working with Tornado
 * [[Torneira|https://github.com/marcelnicolay/torneira]] - Torneira is a lightweight and rapid web framework build on top of Tornado
-* [[whirlwind|https://github.com/trendrr/whirlwind]] - Tornado-based web framework (mako, mongodb)
+* [[tornado-celery|https://github.com/mher/tornado-celery]] - Celery task queue integration with Tornado
 
 ## Projects Built on Tornado
 * [[angemon|https://github.com/fanzeyi/angemon]] - Blog system (more involved than the demo).
