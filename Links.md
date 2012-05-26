@@ -37,6 +37,8 @@
   * [[smtp|https://gist.github.com/1358253]]
 * XML-RPC/JSON-RPC
   * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]]
+* [[Event-Source|http://dev.w3.org/html5/eventsource/]]
+  * Python/Tornado's [[event-source-library|https://github.com/guyzmo/event-source-library]]
 
 ## Web API Libraries
 * [[async_dropbox|https://github.com/bdarnell/async_dropbox]] - Asynchronous python interface to the Dropbox API.
