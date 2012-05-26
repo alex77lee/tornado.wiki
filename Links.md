@@ -10,6 +10,7 @@
   * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - [[amqp|http://www.amqp.org/]] 0.9.1 compliant
 * [[CouchDB|http://couchdb.apache.org/]]
   * [[trombi|http://github.com/inoi/trombi]]
+  * [[corduroy|http://samizdat.cc/corduroy]]
 * DNS
   * [[tornado-dns|https://github.com/eklitzke/tornado-dns]]
 * [[HBase|http://hbase.apache.org/]]
