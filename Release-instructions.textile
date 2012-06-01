@@ -11,3 +11,4 @@
 # Update PyPI: Go to "here":http://pypi.python.org/pypi/tornado, click edit, upload @tornado.egg-info/PKG-INFO@ (created by @setup.py sdist@).  Ask Ben for access.  TODO: figure out why python2.7 setup.py doesn't generate egg info.  Upload the source tarball here too.
 # Update branches (TODO: document branch policy)
 # Announce via google group
+# Go to readthedocs.org and update the default version
