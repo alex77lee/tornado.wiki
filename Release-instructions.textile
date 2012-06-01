@@ -8,6 +8,6 @@
 # For a patch relase, merge the newly-created tag into master: @git checkout master; git merge v1.1.1@
 # Push the code and tag to github: @git push origin master; git push origin tag v1.1.1@
 # Update the website in appengine (@make -C website clean sphinx; dev_appserver.py website@, test localhost:8080, @appcfg.py update website@)
-# Update PyPI: Go to "here":http://pypi.python.org/pypi/tornado, click edit, upload @tornado.egg-info/PKG-INFO@ (created by @setup.py sdist@).  Ask Ben for access.  TODO: figure out why python2.7 setup.py doesn't generate egg info.
+# Update PyPI: Go to "here":http://pypi.python.org/pypi/tornado, click edit, upload @tornado.egg-info/PKG-INFO@ (created by @setup.py sdist@).  Ask Ben for access.  TODO: figure out why python2.7 setup.py doesn't generate egg info.  Upload the source tarball here too.
 # Update branches (TODO: document branch policy)
-# Announce via google group, twitter, facebook page, etc
+# Announce via google group
