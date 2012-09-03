@@ -14,3 +14,11 @@ instead of `self.get_argument("foo")`:
     def prepare(self):
         if self.request.headers.get("Content-Type") == "application/json":
             self.json_args = json_decode(self.request.body)
+
+## How do I make a custom 404 page?
+
+Just add a rule at the end of your handlers list that matches everything:
+
+    (r'.*', My404Handler)
+
+In `My404Handler`, use `self.set_status(404)` and then render a page as usual.  For non-404 errors, you can override `write_error` in your handler class.
