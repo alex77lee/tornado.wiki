@@ -73,7 +73,7 @@ use of Tornado in hh.ru
 * [[Torneira|https://github.com/marcelnicolay/torneira]] - Torneira is a lightweight and rapid web framework build on top of Tornado
 * [[tornado-celery|https://github.com/mher/tornado-celery]] - Celery task queue integration with Tornado
 * [[tornado-spdy|https://github.com/alekstorm/tornado/tree/spdy]] - Fork of Tornado providing experimental SPDY v2 support.
-* [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweightORM and backend support
+* [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweight ORM and backend support
 
 ## Projects Built on Tornado
 * [[angemon|https://github.com/fanzeyi/angemon]] - Blog system (more involved than the demo).
