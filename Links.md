@@ -80,6 +80,7 @@ use of Tornado in hh.ru
 ## Projects Built on Tornado
 * [[angemon|https://github.com/fanzeyi/angemon]] - Blog system (more involved than the demo).
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
+* [[Eucalyptus User Console|http://coderslike.us/2012/11/11/installing-the-eucalyptus-console-from-source-and-packages/]] - User Console using Tornado, boto, jQuery.
 * [[Gate One|https://github.com/liftoff/GateOne]] - Web-based Terminal Emulator and SSH Client.
 * [[GraphTerm|https://github.com/mitotic/graphterm]] - A "graphical terminal interface" that extends xterm by adding GUI-like features and session sharing
 * [[hbase-tornado-demo|https://github.com/hammer/hbase-tornado-demo]] - A demonstration of how to use HBase and Tornado to build a web application.
