@@ -24,7 +24,7 @@
   * [[asyncmongo|http://github.com/bitly/asyncmongo]]
 * [[MySQL|http://www.mysql.com/]]
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - 
-  * [[amysql|https://github.com/abael/amysql]] - 
+  * [[amysql|https://github.com/abael/amysql]]
 [[adisp|https://launchpad.net/adisp]]/[[MySQLdb|http://mysql-python.sourceforge.net/]] based
 * [[PostgreSQL|http://www.postgresql.org/]]
   * [[momoko|https://github.com/FSX/momoko]] - [[psycopg|http://initd.org/psycopg/]] wrapper.
