@@ -22,6 +22,7 @@
   * [[memnado|https://github.com/clofresh/memnado]]
 * [[MongoDB|http://www.mongodb.org/]] 
   * [[asyncmongo|http://github.com/bitly/asyncmongo]]
+  * [[Motor|http://emptysquare.net/motor/]]
 * [[MySQL|http://www.mysql.com/]]
   * [[amysql|https://github.com/abael/amysql]] pure C language, base on Python native socket(support Python async).
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - 
@@ -77,7 +78,9 @@ use of Tornado in hh.ru
 * [[Torneira|https://github.com/marcelnicolay/torneira]] - Torneira is a lightweight and rapid web framework build on top of Tornado
 * [[tornado-celery|https://github.com/mher/tornado-celery]] - Celery task queue integration with Tornado
 * [[tornado-spdy|https://github.com/alekstorm/tornado/tree/spdy]] - Fork of Tornado providing experimental SPDY v2 support.
+* [[Toro|http://toro.readthedocs.org/]] - Locks and queues for Tornado
 * [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweight ORM and backend support
+* [[YieldPoints|https://yieldpoints.readthedocs.org/]] - Simple extensions to Tornado’s gen module
 
 ## Projects Built on Tornado
 * [[angemon|https://github.com/fanzeyi/angemon]] - Blog system (more involved than the demo).
