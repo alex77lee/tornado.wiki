@@ -24,11 +24,8 @@ Traditionally, Tornado apps are single-process and require an external process m
 * [start-stop-daemon example](https://groups.google.com/forum/#!msg/python-tornado/g6cBspIplMQ/4l7Sv_K6afIJ) - if you are running a standard Linux system this is an easy way to daemonize your Tornado app
 
 #### Tornado Multi-Process
-
-Recently multi-process serving has been 
-Most Tornado apps are single-process 
-Traditionally, Tornado apps are single-processes that are managed by an external process manager
-
+As mentioned above, Tornado's [HTTPServer can be configured](http://www.tornadoweb.org/documentation/httpserver.html#http-server) for both multiple processes on a single or multiple sockets.
+ 
 ### Proxying
 The official docs includes an [example for running nginx](http://www.tornadoweb.org/documentation/overview.html#running-tornado-in-production) as a load balancing proxy and for serving static files.
 
