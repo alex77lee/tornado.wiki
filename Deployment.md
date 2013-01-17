@@ -19,7 +19,6 @@ Traditionally, Tornado apps are single-process and require an external process m
 * [Deploy tornado application](http://blog.thisisfeifan.com/2012/06/deploy-tornado-application.html) - short tutorial w/ Supervisor and nginx setup walkthrough
 * [supervisord-example.conf](https://gist.github.com/802561) - this is an example cfg for running 4 tornado instances
 * [Nginx Supervisod Module](http://nginxvslighttpd.com/2011/06/02/nginx-supervisord-module/) - this module allows nginx to start/stop backends on demand
-* [Deploying Python web (Tornado) applications to multiple servers](http://serverfault.com/questions/274154/deploying-python-web-tornado-applications-to-multiple-servers) - short discussion on using a Load Balancer for live migration w/o downtime
 
 #### Daemonizing
 * [start-stop-daemon example](https://groups.google.com/forum/#!msg/python-tornado/g6cBspIplMQ/4l7Sv_K6afIJ) - if you are running a standard Linux system this is an easy way to daemonize your Tornado app
@@ -32,4 +31,9 @@ Traditionally, Tornado apps are single-processes that are managed by an external
 
 ### Proxying
 The official docs includes an [example for running nginx](http://www.tornadoweb.org/documentation/overview.html#running-tornado-in-production) as a load balancing proxy and for serving static files.
-* 
+
+### Deployment
+* [Deploying Python web (Tornado) applications to multiple servers](http://serverfault.com/questions/274154/deploying-python-web-tornado-applications-to-multiple-servers) - short discussion on using a Load Balancer for live migration w/o downtime
+* [Rolling Deployment w/ Fabric](http://stackoverflow.com/questions/9148443/is-there-a-way-to-conduct-rolling-deployment-in-fabric-files)
+* [Python Deployment Anti-Patterns](http://hynek.me/articles/python-deployment-anti-patterns/)
+* [buedafab](https://github.com/bueda/ops) - a nice collection of Fabric deployment scripts w/ EC2
