@@ -89,6 +89,7 @@ use of Tornado in hh.ru
 * [[Gate One|https://github.com/liftoff/GateOne]] - Web-based Terminal Emulator and SSH Client.
 * [[GraphTerm|https://github.com/mitotic/graphterm]] - A "graphical terminal interface" that extends xterm by adding GUI-like features and session sharing
 * [[hbase-tornado-demo|https://github.com/hammer/hbase-tornado-demo]] - A demonstration of how to use HBase and Tornado to build a web application.
+* [[iPython Notebook|http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html]] - interactive notebook for running/sharing Python code w/ rich data display (plotting, math symbols, etc)
 * [[protocolbuf-rpc-server|http://code.google.com/p/protocolbuf-rpc-server/source/browse/#svn%2Ftrunk%2Fprotocolbuf-rpc-serverhttps]] - RPC server using protobuf
 * [[ragechats|https://github.com/ragechats/ragechats]] - Reddit themed real-time chats using Tornado, WebSockets, and Redis.
 * [[redqueue|https://github.com/superisaac/redqueue]] - A light-weight queue server in python tornado, it uses memcache protocol and store queues persistently.
