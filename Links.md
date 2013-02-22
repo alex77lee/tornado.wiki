@@ -57,6 +57,7 @@
 * [[greplin-tornado-stripe|https://github.com/Greplin/greplin-tornado-stripe]] - Tornado bindings for Stripe's API.
 * [[sso|https://github.com/liftoff/GateOne/blob/master/gateone/sso.py]] - Tornado authentication handler to perform Single Sign-On (SSO) via Kerberos.
 * [[TweetStream|https://github.com/joshmarshall/TweetStream]] - Simple Twitter Streaming client for Tornado.
+* [[laastfm|https://github.com/jkbr/laastfm]] - A client for the Last.fm API. Includes an async client for Tornado.
 
 ## Helper Libraries / Frameworks
 * [[AsyncMongo-Sessions|https://github.com/joerussbowman/AsyncMongo-Sessions]] - A sessions library for Tornado using AsyncMongo
