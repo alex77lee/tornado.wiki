@@ -106,6 +106,7 @@ use of Tornado in hh.ru
 * [[TwitTornado|https://github.com/godavemon/TwitTornado]] - a real-time Twitter Client.
 * [[uploadr|https://github.com/nbarrientos/uploadr]] - Simple file hosting service written on top of Tornado.
 * [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB).
+* [[restful-distributed-lock-manager (RDLM)|https://github.com/thefab/restful-distributed-lock-manager]] - A RESTful Distributed Lock Manager
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
