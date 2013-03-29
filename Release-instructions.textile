@@ -1,14 +1,12 @@
-# Start from a clean slate: remove any @_auto2to3*@ files and the @build@ directory (consider doing @git clean -fdx@ or working from a fresh clone)
 # For a patch release, checkout the previous release (@git checkout v1.1.0@), and then make changes (using git cherry-pick or rebase as needed).  For a full release, @git checkout master@.
+# Move release notes from next.rst to their final location and update release date.
 # Update version numbers in code (@setup.py@, @__init__.py@).  "Sample commit":http://github.com/facebook/tornado/commit/2338348edda61c663fff8a7f6f77cf489bf63de6
 # Tag the release: @git tag -a v1.1.1@  Paste release notes into the editor window that pops up.
-# Build the release tarball: @python2.7 setup.py sdist@ (the tarball goes in @dist/tornado-1.1.1.tar.gz@) (TODO: figure out why python2.6 doesn't include certificate files in tarball, but python2.7 doesn't generate egg-info)
-# Test the release tarball in an isolated environment: @pip -E /tmp/test_env install dist/tornado-1.1.1.tar.gz; /tmp/test_env/bin/python -m tornado.test.runtests@.  Don't run this from the tornado source directory.
-# Upload the tarball to github's "downloads page":http://github.com/facebook/tornado/downloads (we don't use github's tag-generated tarballs directly because they have funny names)
+# Build the release tarball: @python setup.py sdist@ (the tarball goes in @dist/tornado-3.0.tar.gz@)
+# Test the release tarball in an isolated environment: @virtualenv /tmp/test_env; cd /tmp/test_env; source bin/activate; pip install path/to/tornado-3.0.tar.gz; python -m tornado.test.runtests@.
+# Upload the tarball to pypi: @python setup.py sdist upload@
 # For a patch relase, merge the newly-created tag into master: @git checkout master; git merge v1.1.1@
 # Push the code and tag to github: @git push origin master; git push origin tag v1.1.1@
-# Update the website in appengine (@make -C website clean sphinx; dev_appserver.py website@, test localhost:8080, @appcfg.py --oauth2 update website@)
-# Update PyPI: Go to "here":http://pypi.python.org/pypi/tornado, click edit, upload @tornado.egg-info/PKG-INFO@ (created by @setup.py sdist@).  Ask Ben for access.  TODO: figure out why python2.7 setup.py doesn't generate egg info.  Upload the source tarball here too.
 # Update branches (TODO: document branch policy)
 # Announce via google group
 # Go to readthedocs.org and update the default version
