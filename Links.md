@@ -8,6 +8,8 @@
   * [[asyncdynamo|https://github.com/bitly/asyncdynamo]]
 * [[AMQP|http://www.amqp.org/]]
   * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - [[amqp|http://www.amqp.org/]] 0.9.1 compliant
+* [[Beanstalkd|http://kr.github.com/beanstalkd/]]
+  * [[beanstalkt|https://bitbucket.org/nephics/beanstalkt]]
 * [[CouchDB|http://couchdb.apache.org/]]
   * [[trombi|http://github.com/inoi/trombi]]
   * [[corduroy|http://samizdat.cc/corduroy]]
