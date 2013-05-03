@@ -114,6 +114,8 @@ use of Tornado in hh.ru
 * [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB).
 * [[restful-distributed-lock-manager (RDLM)|https://github.com/thefab/restful-distributed-lock-manager]] - A RESTful Distributed Lock Manager
 * [[ spiro|https://github.com/koblas/spiro]] - A Tornado Web Crawler (Distributed) 
+* [[ blackhole|http://blackhole.io]] - Tornado powered MTA (mail transport agent) that is designed for handling large volumes of email without handling any of the messages and doing no disk bound I/O.
+* [[hoard|https://github.com/kura/hoard]] - A Tornado powered honey pot MTA built on top of Blackhole
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
