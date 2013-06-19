@@ -35,7 +35,7 @@
 * [[RabbitMQ|http://www.rabbitmq.com]]
   * [[Pika|https://github.com/pika/pika]]
 * [[Redis|http://redis.io/]]
-  * [[brukva|https://github.com/evilkost/brukva]]
+  * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
 * [[Socket.IO|http://socket.io/]]
   * [[tornadio2|https://github.com/MrJoes/tornadio2]]
 * [[subprocess|http://docs.python.org/library/subprocess.html]] (local)
