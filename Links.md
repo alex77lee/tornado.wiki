@@ -87,6 +87,7 @@ use of Tornado in hh.ru
 * [[Toro|http://toro.readthedocs.org/]] - Locks and queues for Tornado
 * [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweight ORM and backend support
 * [[YieldPoints|https://yieldpoints.readthedocs.org/]] - Simple extensions to Tornado’s gen module
+* [[tornado-encookie|https://github.com/whardier/tornado-encookie]] - Encrypted cookie support for Tornado (quick session replacement)
 
 ## Projects Built on Tornado
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
