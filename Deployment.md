@@ -2,7 +2,7 @@
 Most Tornado apps are run as single processes. For production, this usually means a fairly straight-forward combination of external process management and proxying. Here are some gathered best practices/resources.
 
 ## Development
-When [debug mode](http://www.tornadoweb.org/documentation/overview.html#debug-mode-and-automatic-reloading) is enabled, templates are not cached and the app will automatically restart during development. This will fail if a Python syntax error occurs, however. (This can be worked around w/ some [additional code](https://groups.google.com/d/msg/python-tornado/OANxsGUP2IA/dOcUh0b8YmYJ) or by using [Supervisor](http://supervisord.org/) in development)
+When [debug mode](http://www.tornadoweb.org/en/stable/overview.html#debug-mode-and-automatic-reloading) is enabled, templates are not cached and the app will automatically restart during development. This will fail if a Python syntax error occurs, however. (This can be worked around w/ some [additional code](https://groups.google.com/d/msg/python-tornado/OANxsGUP2IA/dOcUh0b8YmYJ) or by using [Supervisor](http://supervisord.org/) in development)
 
 You might want to run your app from a terminal multiplexer like [screen](http://www.gnu.org/software/screen/) or [tmux](http://tmux.sourceforge.net/) for more flexibility in leaving things running and tracing fatal errors. 
 
