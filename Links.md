@@ -38,6 +38,8 @@
   * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
 * [[Socket.IO|http://socket.io/]]
   * [[tornadio2|https://github.com/MrJoes/tornadio2]]
+* [[Solr|http://lucene.apache.org/solr/]]
+  * [[pysolr-tornado|https://github.com/nieldomingo/pysolr-tornado]] based on [[pysolr|https://github.com/toastdriven/pysolr]]
 * [[subprocess|http://docs.python.org/library/subprocess.html]] (local)
   * [[AsyncProcessMixIn|http://tornadogists.org/489093/]]
 * [[SMTP|http://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol]]
