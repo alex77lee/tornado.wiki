@@ -38,6 +38,8 @@
   * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
 * [[Socket.IO|http://socket.io/]]
   * [[tornadio2|https://github.com/MrJoes/tornadio2]]
+* Socks5 Proxy Server
+  * [[Fukei|https://github.com/thomashuang/Fukei]]
 * [[Solr|http://lucene.apache.org/solr/]]
   * [[pysolr-tornado|https://github.com/nieldomingo/pysolr-tornado]] based on [[pysolr|https://github.com/toastdriven/pysolr]]
 * [[subprocess|http://docs.python.org/library/subprocess.html]] (local)
