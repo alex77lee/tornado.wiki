@@ -12,7 +12,7 @@ You might want to run your app from a terminal multiplexer like [screen](http://
 Typically in production, multiple tornado app processes are run (at least one per core) with a frontend proxy.  Tornado developer bdarnell has a [tornado-production-skeleton](https://github.com/bdarnell/tornado-production-skeleton/) illustrating this using [Supervisor](http://supervisord.org/) (process management) and [nginx](http://nginx.org/) (proxying).
 
 ### Process Management
-Traditionally, Tornado apps are single-process and require an external process manager, however [HTTPServer can be run with multiple processes](http://www.tornadoweb.org/documentation/httpserver.html#http-server). Additionally, there are a couple [additional helpers](http://www.tornadoweb.org/documentation/process.html) for helping out with managing multiple processes.
+Traditionally, Tornado apps are single-process and require an external process manager, however [HTTPServer can be run with multiple processes](http://www.tornadoweb.org/en/stable/httpserver.html#http-server). Additionally, there are a couple [additional helpers](http://www.tornadoweb.org/en/stable/process.html) for helping out with managing multiple processes.
 
 #### Supervisor
 * [Managing multiple Pylons apps with Supervisor](http://countergram.com/pylons-supervisor) - an excellent tutorial for getting started with Supervisor
@@ -24,10 +24,10 @@ Traditionally, Tornado apps are single-process and require an external process m
 * [start-stop-daemon example](https://groups.google.com/forum/#!msg/python-tornado/g6cBspIplMQ/4l7Sv_K6afIJ) - if you are running a standard Linux system this is an easy way to daemonize your Tornado app
 
 #### Tornado Multi-Process
-As mentioned above, Tornado's [HTTPServer can be configured](http://www.tornadoweb.org/documentation/httpserver.html#http-server) for both multiple processes on a single or multiple sockets.
+As mentioned above, Tornado's [HTTPServer can be configured](http://www.tornadoweb.org/en/stable/httpserver.html#http-server) for both multiple processes on a single or multiple sockets.
  
 ### Proxying
-The official docs includes an [example for running nginx](http://www.tornadoweb.org/documentation/overview.html#running-tornado-in-production) as a load balancing proxy and for serving static files.
+The official docs includes an [example for running nginx](http://www.tornadoweb.org/en/stable/overview.html#running-tornado-in-production) as a load balancing proxy and for serving static files.
 
 ### Deployment
 * [Deploying Python web (Tornado) applications to multiple servers](http://serverfault.com/questions/274154/deploying-python-web-tornado-applications-to-multiple-servers) - short discussion on using a Load Balancer for live migration w/o downtime
