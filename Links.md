@@ -123,6 +123,7 @@ use of Tornado in hh.ru
 * [[ blackhole|http://blackhole.io]] - Tornado powered MTA (mail transport agent) that is designed for handling large volumes of email without handling any of the messages and doing no disk bound I/O.
 * [[hoard|https://github.com/kura/hoard]] - A Tornado powered honey pot MTA built on top of Blackhole
 * [[torelp|https://github.com/whardier/torelp]] - Tornado based RELP server (Reliable Event Logging Protocol) designed to receive logs from RELP capable log servers (rsyslog)
+* [[Wpull|https://github.com/chfoo/wpull]] - Wget-compatible web downloader.
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
