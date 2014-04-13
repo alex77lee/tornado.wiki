@@ -22,6 +22,7 @@ Traditionally, Tornado apps are single-process and require an external process m
 
 #### Daemonizing
 * [start-stop-daemon example](https://groups.google.com/forum/#!msg/python-tornado/g6cBspIplMQ/4l7Sv_K6afIJ) - if you are running a standard Linux system this is an easy way to daemonize your Tornado app
+* [Upstart example](https://gist.github.com/csytan/10597221) - Upstart is built into Ubuntu and can respawn crashed instances.
 
 #### Tornado Multi-Process
 As mentioned above, Tornado's [HTTPServer can be configured](http://www.tornadoweb.org/en/stable/httpserver.html#http-server) for both multiple processes on a single or multiple sockets.
