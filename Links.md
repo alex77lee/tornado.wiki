@@ -1,6 +1,6 @@
 ## General Resources
 * [[tornado.poweredsites.org|http://tornado.poweredsites.org]] - Listing of sites using Tornado.
-* [[TornadoGists|http://tornadogists.org/]] - A place to post and discuss snippets of Tornado-related code.
+* [[TornadoGists|http://tornadogists.com/]] - A place to post and discuss snippets of Tornado-related code.
 * [[tornadoweb.cn|http://www.tornadoweb.cn]] - A mirror site of tornadoweb.org for China Tornado Users.
 
 ## Async Client Libraries built on tornado.ioloop
