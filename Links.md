@@ -94,6 +94,7 @@ use of Tornado in hh.ru
 * [[YieldPoints|https://yieldpoints.readthedocs.org/]] - Simple extensions to Tornado’s gen module
 * [[tornado-encookie|https://github.com/whardier/tornado-encookie]] - Encrypted cookie support for Tornado (quick session replacement)
 * [[twork|https://github.com/bufferx/twork]] - twork is a Tornado app frameWork
+* [[mownfish|https://https://github.com/Ethan-Zhang/mownfish]] - A productional skeleton for Tornado
 
 ## Projects Built on Tornado
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
