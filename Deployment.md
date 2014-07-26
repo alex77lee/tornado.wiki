@@ -28,7 +28,7 @@ Traditionally, Tornado apps are single-process and require an external process m
 As mentioned above, Tornado's [HTTPServer can be configured](http://www.tornadoweb.org/en/stable/httpserver.html#http-server) for both multiple processes on a single or multiple sockets.
  
 ### Proxying
-The official docs includes an [example for running nginx](http://www.tornadoweb.org/en/stable/overview.html#running-tornado-in-production) as a load balancing proxy and for serving static files.
+The official docs includes an [example for running nginx](http://tornado.readthedocs.org/en/stable/guide/running.html#running-behind-a-load-balancer) as a load balancing proxy and for serving static files.
 
 ### Deployment
 * [Deploying Python web (Tornado) applications to multiple servers](http://serverfault.com/questions/274154/deploying-python-web-tornado-applications-to-multiple-servers) - short discussion on using a Load Balancer for live migration w/o downtime
