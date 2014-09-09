@@ -6,6 +6,8 @@
 ## Async Client Libraries built on tornado.ioloop
 * [[Amazon DynamoDB|http://aws.amazon.com/dynamodb/]]
   * [[asyncdynamo|https://github.com/bitly/asyncdynamo]]
+* [[Amazon Web Services|http://aws.amazon.com]]
+  * [[ botocore|https://github.com/boto/botocore ]] with [[ tornado-botocore|https://github.com/nanvel/tornado-botocore ]]
 * [[AMQP|http://www.amqp.org/]]
   * [[stormed-amqp|https://github.com/paolo-losi/stormed-amqp]] - [[amqp|http://www.amqp.org/]] 0.9.1 compliant
 * [[Beanstalkd|http://kr.github.com/beanstalkd/]]
