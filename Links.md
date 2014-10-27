@@ -128,6 +128,7 @@ use of Tornado in hh.ru
 * [[hoard|https://github.com/kura/hoard]] - A Tornado powered honey pot MTA built on top of Blackhole
 * [[torelp|https://github.com/whardier/torelp]] - Tornado based RELP server (Reliable Event Logging Protocol) designed to receive logs from RELP capable log servers (rsyslog)
 * [[Wpull|https://github.com/chfoo/wpull]] - Wget-compatible web downloader.
+* [[graphite-beacon|https://github.com/klen/graphite-beacon]] - Graphite Alerting application.
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
