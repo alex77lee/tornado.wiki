@@ -75,6 +75,7 @@
 * [[userapp.tornado|https://github.com/userapp-io/userapp-tornado]] - Tornado specific decorators for easy user authentication using [[UserApp|https://www.userapp.io/]].
 * [[dustdevil|https://github.com/inviscid/dustdevil]] - Lightweight session handling class w/ multiple backends
 and MongoDB.
+* [[greenado|https://github.com/virtuald/greenado]] - Greenlet-based coroutines for Tornado
 * [[handlerbag|https://github.com/parente/handlerbag]] - A little layer on top of Tornado to manage a bag of dynamic utility handlers
 * [[OpenCoweb|http://github.com/opencoweb/coweb]] - Framework for building cooperative web apps; includes a Tornado coweb server based on the [[cometd|http://cometd.org/]] [[Bayeux|http://cometd.org/documentation/bayeux/spec]] protocol
 * [[pycket|https://github.com/diogobaeder/pycket]] - session library, written for use with Redis or Memcached, and Tornado
