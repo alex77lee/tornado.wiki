@@ -45,7 +45,7 @@
 * [[Solr|http://lucene.apache.org/solr/]]
   * [[pysolr-tornado|https://github.com/nieldomingo/pysolr-tornado]] based on [[pysolr|https://github.com/toastdriven/pysolr]]
 * [[subprocess|http://docs.python.org/library/subprocess.html]] (local)
-  * [[AsyncProcessMixIn|http://tornadogists.org/489093/]]
+  * [[AsyncProcessMixIn|https://gist.github.com/pplante/489093]]
 * [[SMTP|http://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol]]
   * [[smtp|https://gist.github.com/1358253]]
 * XML-RPC/JSON-RPC
