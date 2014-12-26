@@ -27,6 +27,6 @@ To install with pip and Python 2 using Visual Studio 2013, trick into thinking V
 
 For pip and Python 3 and Visual Studio 2013, trick into thinking Visual C++ 10:
 
-    SET VS100COMNTOOLS=$VS120COMNTOOLS
+    SET VS100COMNTOOLS=%VS120COMNTOOLS%
 
 Then proceed with the pip install tornado.  You might needs quotes if there are spaces in the path.
