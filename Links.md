@@ -99,6 +99,7 @@ use of Tornado in hh.ru
 * [[twork|https://github.com/bufferx/twork]] - twork is a Tornado app frameWork
 * [[mownfish|https://https://github.com/Ethan-Zhang/mownfish]] - A productional skeleton for Tornado
 * [[Tornado-JSON|https://github.com/hfaran/Tornado-JSON]] - A simple JSON API framework based on Tornado
+* [[Torngas|https://github.com/mqingyn/torngas]] - A Django like framework based on Tornado
 
 ## Projects Built on Tornado
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
