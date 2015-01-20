@@ -18,7 +18,6 @@ Traditionally, Tornado apps are single-process and require an external process m
 * [Managing multiple Pylons apps with Supervisor](http://countergram.com/pylons-supervisor) - an excellent tutorial for getting started with Supervisor
 * [Deploy tornado application](http://blog.thisisfeifan.com/2012/06/deploy-tornado-application.html) - short tutorial w/ Supervisor and nginx setup walkthrough
 * [supervisord-example.conf](https://gist.github.com/802561) - this is an example cfg for running 4 tornado instances
-* [Nginx Supervisod Module](http://nginxvslighttpd.com/2011/06/02/nginx-supervisord-module/) - this module allows nginx to start/stop backends on demand
 
 #### Daemonizing
 * [start-stop-daemon example](https://groups.google.com/forum/#!msg/python-tornado/g6cBspIplMQ/4l7Sv_K6afIJ) - if you are running a standard Linux system this is an easy way to daemonize your Tornado app
