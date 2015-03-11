@@ -115,6 +115,7 @@ use of Tornado in hh.ru
 * [[ragechats|https://github.com/ragechats/ragechats]] - Reddit themed real-time chats using Tornado, WebSockets, and Redis.
 * [[redqueue|https://github.com/superisaac/redqueue]] - A light-weight queue server in python tornado, it uses memcache protocol and store queues persistently.
 * [[Scale0|https://github.com/joerussbowman/Scale0]] - A proxy server using zeromq and Tornado.
+* [[selene|https://github.com/puentesarrin/selene]] -  A simple CMS for blogging built with Tornado and MongoDB
 * [[spotnado|https://github.com/mkjones/spotnado]] - A Tornado webserver for controlling Spotify.
 * [[Spyder|http://retresco.github.com/Spyder/]] - Spyder is a scalable web-spider written in Python using the non-blocking Tornado library and ZeroMQ as messaging layer. The messages are serialized using Thrift.
 * [[tornado-blog|https://github.com/bgolub/tornado-blog]] - Blog system (more involved than the demo).
