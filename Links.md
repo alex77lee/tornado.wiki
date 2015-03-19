@@ -27,6 +27,7 @@
 * [[MongoDB|http://www.mongodb.org/]] 
   * [[asyncmongo|http://github.com/bitly/asyncmongo]]
   * [[Motor|http://github.com/mongodb/motor/]]
+  * [[PyEnty|https://github.com/leodesouza/pyenty/]]
 * [[MySQL|http://www.mysql.com/]]
   * [[amysql|https://github.com/abael/amysql]] pure C language, base on Python native socket(support Python async).
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - 
