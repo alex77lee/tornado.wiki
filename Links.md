@@ -134,6 +134,7 @@ use of Tornado in hh.ru
 * [[torelp|https://github.com/whardier/torelp]] - Tornado based RELP server (Reliable Event Logging Protocol) designed to receive logs from RELP capable log servers (rsyslog)
 * [[Wpull|https://github.com/chfoo/wpull]] - Wget-compatible web downloader.
 * [[graphite-beacon|https://github.com/klen/graphite-beacon]] - Graphite Alerting application.
+* [[ohmyrepo|https://github.com/no13bus/ohmyrepo]] - It use github webhook and highchart to analysis and show that who star your repository, where are they and show the top 5 followers. And you can fellow some users.
 
 ## Tornado Ports
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
